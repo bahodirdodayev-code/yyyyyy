@@ -1,0 +1,78 @@
+h1{
+    text-align: center;
+    background-color: rgb(176, 176, 255);
+    border: 3px
+    solid red;
+    border-radius: 30px;
+    
+}
+ 
+th,td{
+    border: 1px solid white;
+    border-collapse:collapse ;
+}
+
+table{
+    border: 1px solid white;
+    border-collapse:collapse ;
+}
+
+th{
+    background-color: red;
+}
+{
+    background-color: yellow;
+}
+td{
+    background-color: rgb(161, 15, 184);
+}
+.Tesla{
+    background-color: yellow;
+}
+.big{
+    background-color: green;
+}
+.Y{
+    color:red;
+}
+.Bizning{
+    color: green;
+}
+.X{
+    color: yellow;
+}
+.m{
+    color: green;
+}
+.S{
+    color: gray;
+}
+th,
+td {
+  border: 1px solid black;
+}
+.Tesla{
+    background-color: yellow;
+}
+table {
+  border: 1px solid black;
+  border-collapse: collapse;
+  width: 60%;
+  text-align: center;
+}
+
+
+
+.big {
+  display: flex;
+  align-items: center;
+  justify-content: space-around;
+  width: 100%;
+}
+
+
+button{
+    background-color: rgb(104, 255, 10);
+    width: 20%;
+    border: none;
+}
